@@ -16,8 +16,9 @@
     with pkgs; rec {
       devShell = mkShell rec {
         buildInputs = [
-          nodePackages.typescript-language-server
-          nodePackages.vscode-langservers-extracted
+          nodejs_26
+          typescript-language-server
+          vscode-langservers-extracted
           tailwindcss-language-server
           oxlint
           oxfmt

@@ -13,6 +13,8 @@ The personal site for [Pixel Brush](https://pixelbru.sh), deployed as a static e
 
 ## Development
 
+Requires Node.js 26 or newer.
+
 ```bash
 bun install
 bun dev          # http://localhost:3000
