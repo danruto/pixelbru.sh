@@ -24,12 +24,15 @@ const CONTACT_POINTS = [
     },
 ]
 
+// Read once at module load: the static export fixes the year at build time
+const CURRENT_YEAR = new Date().getUTCFullYear()
+
 const Footer: React.FC = () => (
     <footer className="border-t">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 md:flex-row md:px-6">
             <div className="flex flex-col items-center gap-1 md:items-start">
                 <Logo className="text-lg" />
-                <p className="text-muted-foreground text-sm">© Pixel Brush Pty. Ltd. {new Date().getUTCFullYear()}</p>
+                <p className="text-muted-foreground text-sm">© Pixel Brush Pty. Ltd. {CURRENT_YEAR}</p>
             </div>
             <ul className="flex gap-2">
                 {CONTACT_POINTS.map((cp) => (
